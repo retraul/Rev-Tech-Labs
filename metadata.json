@@ -1,0 +1,6 @@
+{
+  "name": "Engine Rev Simulator",
+  "description": "An interactive web app to test, simulate, and rev engine sounds by uploading custom audio or using built-in engine synthesis, controlled with an immersive gas pedal and a responsive RPM tachometer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
